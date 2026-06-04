@@ -81,14 +81,11 @@ while True:
                 continue
 
             print("\nDANH SÁCH NHÂN VIÊN")
-            print(f"{'ID':<10}{'Tên':<25}{'Lương':<15}")
+            print(f"{'ID':<10} | {'Tên':<25} | {'Lương':<15}")
 
             for employee in employee_list:
                 print(
-                    f"{employee['id']:<10}"
-                    f"{employee['name']:<25}"
-                    f"{employee['salary']:,.2f}"
-                )
+                    f"{employee['id']:<10} | {employee['name']:<25} | {employee['salary']:,.2f}")
 
         case 3:
             while True:
