@@ -17,14 +17,14 @@ employee_list = [
 ]
 
 while True:
-    print("=" * 20)
-    print("QUẢN LÝ NHÂN SỰ - STAFF MANAGER")
-    print("=" * 20)
+    print("=" * 50)
+    print("QUẢN LÝ NHÂN SỰ - STAFF MANAGER".center(50))
+    print("=" * 50)
     print("1. Thêm nhân viên mới")
     print("2. Danh sách nhân viên")
     print("3. Xóa nhân viên khỏi hệ thống")
     print("4. Thoát chương trình")
-    print("=" * 20)
+    print("=" * 50)
 
     choice = input("Vui lòng nhập lựa chọn của bạn (1-4): ")
 
