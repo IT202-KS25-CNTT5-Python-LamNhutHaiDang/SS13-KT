@@ -37,35 +37,38 @@ while True:
     match choice:
 
         case 1:
-            name = input("Nhập tên nhân viên: ").strip()
+            while True:
+                name = input("Nhập tên nhân viên: ").strip()
 
-            if not name:
-                print("Tên nhân viên không được để trống!").strip()
-                continue
+                if not name:
+                    print("Tên nhân viên không được để trống!").strip()
+                    continue
 
-            salary = input("Nhập lương nhân viên: ").strip()
+                salary = input("Nhập lương nhân viên: ").strip()
 
-            if not salary:
-                print("Lương nhân viên không được để trống!")
-                continue
+                if not salary:
+                    print("Lương nhân viên không được để trống!")
+                    continue
 
-            salary_check = salary.replace(".", "", 1)
+                salary_check = salary.replace(".", "", 1)
 
-            if not salary_check.isdigit():
-                print("Lương không hợp lệ!")
-                continue
+                if not salary_check.isdigit():
+                    print("Lương không hợp lệ!")
+                    continue
 
-            salary = float(salary)
+                salary = float(salary)
 
-            if salary < 0:
-                print("Lương không hợp lệ!")
-                continue
+                if salary < 0:
+                    print("Lương không hợp lệ!")
+                    continue
+                break
 
             employee = {
                 "id": employee_list[-1]["id"] + 1 if employee_list else 101,
                 "name": name,
                 "salary": salary
             }
+                
 
             employee_list.append(employee)
 
@@ -88,15 +91,17 @@ while True:
                 )
 
         case 3:
-            input_id = input("Nhập ID nhân viên cần xóa: ").strip()
+            while True:
+                input_id = input("Nhập ID nhân viên cần xóa: ").strip()
 
-            if not input_id:
-                print("ID không được để trống!")
-                continue
+                if not input_id:
+                    print("ID không được để trống!")
+                    continue
 
-            if not input_id.isdigit():
-                print("ID phải là số!")
-                continue
+                if not input_id.isdigit():
+                    print("ID phải là số!")
+                    continue
+                break
 
             input_id = int(input_id)
 
